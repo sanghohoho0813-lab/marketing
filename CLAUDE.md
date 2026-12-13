@@ -94,7 +94,14 @@
 
 - **이 저장소는 현재 공개(public)다.** 비공개로 바꾸기 전까지 고객 원본 자료, 대화 원문, 검토 전 원고 초안은 커밋하지 않는다.
 
-## 6. 미확정 사항 (확인 후 업데이트)
+## 6. 작업 도구 (2026-12-13 설치)
+
+- 클라우드 환경(Default) 설정 스크립트가 새 세션마다 설치한다: Agent Reach(검색·읽기), yt-dlp(영상 받기), watch 플러그인(영상 보기), earshot 플러그인(소리 만들기·듣기), OpenMontage(영상 만들기, `~/tools/openmontage`).
+- earshot의 듣기 기능(torch + 모델 약 1GB)은 설정 스크립트에 넣지 않았다. 필요할 때 `uv tool install --force --no-sources "earshot[listen,measure,mcp] @ git+https://github.com/Leonxlnx/earshot"` 후 `earshot doctor --fetch`.
+- YouTube·Instagram은 클라우드 IP를 사이트가 막는다(403). 영상 받기·분석은 대표님 PC에서 하거나 watch의 Gemini 키 경로를 쓴다.
+- Perplexity·Firecrawl·PostHog·Composio는 `claude mcp add`가 클라우드 세션에 이어지지 않으므로 claude.ai 커넥터로 연결한다.
+
+## 7. 미확정 사항 (확인 후 업데이트)
 
 - 상담 유입 경로 (일단은 사례 상세 페이지를 프로필 링크로 쓴다. 카카오 채널이나 신청 폼을 쓸지는 미정)
 - 기존 채널(김팀장의 경영노트)의 유지·이관 방식
